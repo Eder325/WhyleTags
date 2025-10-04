@@ -1,0 +1,12 @@
+#MENSAGENS EM PORTUGUÊS BRASIL
+command_not_player: "&cEsse comando só pode ser executado por jogadores"
+command_no_perm: "&cVocê não tem permissão para executar este comando"
+wrong_command: "&cVocê digitou o comando errado. Use: /tag <tag>"
+no_found_tag: "&cEssa tag não foi encontrada"
+no_perm_equip_tag: "&cVocê não tem permissão para equipar esta tag"
+tag_already_equipped: "&cVocê já está com a tag {tag} &r&cequipada"
+tag_equipped: "&cVocê equipou a tag: {tag}"
+
+#TAGS_INVENTORY DESATIVADO
+no_tags_chat: "&cVocê não tem nenhuma tag :("
+your_tags_chat: "&dSuas tags: "

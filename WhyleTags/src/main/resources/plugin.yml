@@ -1,0 +1,9 @@
+main: com.soares.whyletags.Main
+name: WhyleTags
+version: 1.1
+author: Eder
+softdepend: [PlaceholderAPI, LuckPerms]
+
+commands:
+  tag:
+    description: apenas um teste

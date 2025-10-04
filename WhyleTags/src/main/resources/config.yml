@@ -1,0 +1,29 @@
+#MESSAGES FILE
+language: pt
+
+#Deixe vazio e o comando funcionará para todos
+tag_permission: ""
+
+#MYSQL
+mysql:
+  enable: false
+  host: whylemax
+  username: whylemax
+  password: 123
+  database: whylemax
+  port: 123
+#Configurações do Pool
+  pool:
+    maximum-pool-size: 10
+    minimum-idle: 2
+    idle-timeout: 60000
+    max-lifetime: 1800000
+
+tags_inventory:
+  enable: true
+  title: "&aEscolha sua tag"
+  no_perm_icon: "gray_dye"
+  next_page_icon: "arrow"
+  next_page_name: "&aPróxima página"
+  previous_page_icon: "arrow"
+  previous_page_name: "&aPágina Anterior"

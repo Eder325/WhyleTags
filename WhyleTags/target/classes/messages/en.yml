@@ -1,0 +1,12 @@
+#MESSAGES IN ENGLISH
+command_not_player: "&cThis command can only be executed by players"
+command_no_perm: "&cYou do not have permission to execute this command"
+wrong_command: "&cYou typed the wrong command. Use: /tag <tag>"
+no_found_tag: "&cThis tag was not found"
+no_perm_equip_tag: "&cYou do not have permission to equip this tag"
+tag_already_equipped: "&cYou already have the tag {tag} &r&cequipped"
+tag_equipped: "&cYou equipped the tag: {tag}"
+
+#TAGS CHAT
+no_tags_chat: "&cYou don't have any tags :("
+your_tags_chat: "&dYour tags: "

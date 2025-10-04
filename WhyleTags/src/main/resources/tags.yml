@@ -1,0 +1,38 @@
+dono:
+  display_name: "&4DONO"
+  prefix: "&4[DONO] "
+  suffix: " &d[STAFF]"
+  position: 1
+  permission: "whyletags.tag.dono"
+  icon_visible: false
+  icon: "redstone"
+  preview:
+    - "Prévia: {prefix} {player} {suffix}"
+  extra_permissions:
+    - "system.fly"
+    - "system.gamemode"
+
+vip:
+  display_name: "&dVIP"
+  prefix: "&d[VIP] "
+  suffix: ""
+  position: 2
+  permission: "whyletags.tag.vip"
+  icon_visible: true
+  icon: "head:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmVmYTA5MTU4NmE3OTkyNDdmZTYzNzFkNDI3YmQ0Yjg1ZjlmMmEzODMwOWZiM2ExM2I5NjJlMjdjM2JhNDc3NyJ9fX0="
+  preview:
+    - "Prévia: {prefix} {player} {suffix}"
+  extra_permissions:
+    - "system.fly"
+
+membro:
+  display_name: "&7Membro"
+  prefix: "&7[Membro] "
+  suffix: ""
+  position: 3
+  permission: ""
+  icon_visible: true
+  icon: "iron"
+  preview:
+    - "Prévia: {prefix} {player} {suffix}"
+  extra_permissions:
